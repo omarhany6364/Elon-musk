@@ -1,0 +1,509 @@
+*{
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+ box-sizing: border-box;
+}
+nav {
+  background-color: #000;  
+  padding: 20px;
+  
+}
+html{
+  scroll-behavior: smooth;
+}
+
+nav ul {
+  list-style: none;   
+  margin: 0;
+  padding: 0;
+  display: flex;     
+  justify-content: flex-end; 
+  gap: 20px;         
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  text-decoration: none;  
+  color: white;           
+  font-size: 16px;
+  transition: color 0.3s;
+ 
+}
+
+nav ul li a:hover {
+  color: red;  
+}
+
+
+.logo {
+  color: red;
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: auto; 
+}
+header{
+    width: 100%;
+   height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+  header img {
+      width: 100%;
+
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.5); /* الطبقة السوداء الشفافة */
+    }
+     header h2 {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      color: #ff0101;
+      font-size: 3rem;
+      z-index: 2; /* فوق الطبقة السوداء */
+      text-align: center;
+    }
+    header p{
+        position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, 120%);
+      color: #d9ff01;
+      font-size: 1.5rem;
+      z-index: 2; /* فوق الطبقة السوداء */
+      text-align: center;
+    } 
+    .container img{
+        width: 350px;
+        border-radius: 10px; 
+        margin-left: 50px;
+    }
+  section{
+    display: flex;
+    align-items: center;
+    gap: 10%;
+    margin: 20px;
+  } 
+  .text {
+  max-width: 600px; /* تحدد عرض مناسب للنص */
+}
+.text h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  text-align: left; /* لو عايزها شمال */
+}
+.text p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+hr{
+    border: dashed 2px;
+      margin-top: 20px;
+}
+
+main{
+  display: flex;
+  justify-content: center;
+
+}
+.properties{
+ display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+.column{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.btn{
+  display: flex;
+  justify-content: center;
+
+}
+.btn button{
+  color: #fff;
+  background-color: #ff305b;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+}
+.btn button:hover{
+background-color: #d31b40;
+transition: 0.2s;
+}
+.btn1{
+  margin-right: 40px;
+} 
+/* تنسيقات قسم الخدمات */
+.services-section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+/* تنسيقات عنوان القسم */
+.section-title {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #333;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #f1c40f; /* لون الخطوط */
+    margin: 5px auto 0;
+}
+
+/* تنسيقات حاوية البطاقات */
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* يسمح للبطاقات بالنزول لسطر جديد عند الحاجة */
+    margin-top: 40px;
+}
+
+/* تنسيقات البطاقة الفردية */
+.service-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px); /* تأثير عند مرور الماوس */
+}
+
+/* تنسيقات أيقونة البطاقة */
+.card-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #000;
+    margin: 0 auto 20px;
+    border-radius: 13px;
+}
+
+/* تنسيقات عنوان البطاقة */
+.card-title {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* تنسيقات وصف البطاقة */
+.card-description {
+    font-size: 0.9em;
+    color: #666;
+    line-height: 1.6;
+}
+.container h2{
+  text-align: center;
+  
+}
+.watchs{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin-top: 10%;
+} 
+.watchs img{
+  width: 350px;
+} 
+.container img:hover{
+  background: rgba(0,0,0,0.7);
+  transition: 0.3s;
+}
+
+.portofolio-container{
+  background-color: #eee;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+.text4{
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+}
+.icon span{
+  color: #ff0101;
+  font-size: 35px;
+} 
+.photo img{
+  width: 220px;
+  border-radius: 50%;
+  height: 250px;
+  margin-left: 10px;
+}
+.feedback{
+  display: flex;
+  background-color: #d2cece;
+  margin-top: 30px;
+  padding: 10px 0px;
+  width: 80%;
+   border-radius: 10px;
+}
+.center{
+  display: flex;
+  justify-content: center;
+}
+.mark{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 10vh;
+}
+.text22 p{
+ transform: translateY(40px);
+ margin-left: 70px;
+ max-width: 500px;
+}
+.text22 h1{
+  text-transform: capitalize;
+}
+.Blog2 {
+  background-color: #eee;
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+}
+.Blog2 h2{
+  flex-basis: 100%;
+    text-align: center;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+}
+.card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden; /* يخلي النص والصورة نفس الشكل */
+  max-width: 380px; /* عرض موحد */
+}
+.card img{
+width: 380px;
+border-radius: 15px;
+}
+.text_Blog{
+  max-width: 380px;
+  margin-left: 0px;
+  line-height: 1.5;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 15px; 
+}
+.text_Blog p{
+  color: #808080;
+}
+iframe{
+  border-radius: 15px;
+}
+
+    .complaint-form-container {
+      background: #fff;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+      width: 350px;
+      margin: 20px auto; /* عشان الفورم يجي في النص بشكل معقول */
+      font-family: Arial, sans-serif;
+    }
+
+    .complaint-form-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .complaint-form-group {
+      margin-bottom: 15px;
+    }
+
+    .complaint-form-group label {
+      display: block;
+      margin-bottom: 6px;
+      color: #444;
+      font-weight: bold;
+    }
+
+    .complaint-form-group input,
+    .complaint-form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: 0.3s;
+      font-family: inherit;
+    }
+
+    .complaint-form-group input:focus,
+    .complaint-form-group textarea:focus {
+      border-color: #007BFF;
+      outline: none;
+      box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+    }
+
+    .complaint-form-group textarea {
+      resize: none;
+      min-height: 100px;
+    }
+
+    .complaint-btn {
+      width: 100%;
+      background: #007BFF;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .complaint-btn:hover {
+      background: #0056b3;
+    }
+    .site-footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .footer-socials {
+    margin-bottom: 10px;
+  }
+
+  .social-icon {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    margin: 0 5px;
+    background: #555;
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .social-icon:hover {
+    background: #007BFF;
+  }
+
+  .footer-copy {
+    font-size: 14px;
+    color: #ccc;
+  }
+/*Tablets*/
+@media screen and (max-width: 1024px) {
+  header h2 {
+    font-size: 2.5rem;
+  }
+  header p {
+    font-size: 1.2rem;
+  }
+  .container img {
+    width: 98%;
+    margin-left: 5px;
+  }
+  .text {
+    max-width: 500px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  header h2 {
+    font-size: 2rem;
+  }
+
+  header p {
+    font-size: 1rem;
+  }
+
+  section {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+
+  .text {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .properties {
+    width: 100%;
+    flex-direction: column;
+  }
+.btn{
+margin-top: 40px;
+}
+  .watchs img {
+    max-width: 90%;
+  }
+
+  .feedback {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .text22 p {
+    max-width: 90%;
+    margin-left: 0;
+  }
+
+  .Blog2 .card,
+  .Blog2 iframe {
+    max-width: 90%;
+  }
+
+  .complaint-form-container {
+    width: 95%;
+  }
+}
